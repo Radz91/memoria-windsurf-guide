@@ -1,0 +1,59 @@
+Windsurf (Devin Desktop 3.18.2) agent, one empty session per case, no prompt sent, 0 actions used. Live Memoria server, 23 Dec 2026.
+
+== www address, key file
+2026-12-23T14:10:30.035330Z  INFO toolbox::tools::mcp: MCP server 'memoria' connected successfully
+
+== www address, key file, new home
+2026-12-23T14:13:57.716161Z  INFO toolbox::tools::mcp: MCP server 'memoria' connected successfully
+
+== www address, key file, new home
+2026-12-23T14:14:08.096241Z  INFO toolbox::tools::mcp: MCP server 'memoria' connected successfully
+
+== address without www, same key
+2026-12-23T14:10:21.561702Z  WARN toolbox::tools::mcp: MCP server 'memoria' connection failed: Streamable HTTP connection failed for 'memoria' at 'https://memoriaagent.site/mcp': Auth required, when send discover request: Auth required: Auth required: authorization required: Bearer
+2026-12-23T14:10:21.561798Z  WARN chisel_mcp::mcp_description_cache: Failed to connect to MCP server 'memoria' for description: Streamable HTTP connection failed for 'memoria' at 'https://memoriaagent.site/mcp'
+
+== address without www, same key
+2026-12-23T14:10:47.155183Z  WARN toolbox::tools::mcp: MCP server 'memoria' connection failed: Streamable HTTP connection failed for 'memoria' at 'https://memoriaagent.site/mcp': Auth required, when send discover request: Auth required: Auth required: authorization required: Bearer
+2026-12-23T14:10:47.155261Z  WARN chisel_mcp::mcp_description_cache: Failed to connect to MCP server 'memoria' for description: Streamable HTTP connection failed for 'memoria' at 'https://memoriaagent.site/mcp'
+
+== made-up key
+2026-12-23T14:10:29.769836Z  WARN toolbox::tools::mcp: MCP server 'memoria' connection failed: Streamable HTTP connection failed for 'memoria' at 'https://www.memoriaagent.site/mcp': Auth required, when send discover request: Auth required: Auth required: authorization required: Bearer
+2026-12-23T14:10:29.769923Z  WARN chisel_mcp::mcp_description_cache: Failed to connect to MCP server 'memoria' for description: Streamable HTTP connection failed for 'memoria' at 'https://www.memoriaagent.site/mcp'
+
+== made-up key
+2026-12-23T14:10:46.202575Z  WARN toolbox::tools::mcp: MCP server 'memoria' connection failed: Streamable HTTP connection failed for 'memoria' at 'https://www.memoriaagent.site/mcp': Auth required, when send discover request: Auth required: Auth required: authorization required: Bearer
+2026-12-23T14:10:46.202664Z  WARN chisel_mcp::mcp_description_cache: Failed to connect to MCP server 'memoria' for description: Streamable HTTP connection failed for 'memoria' at 'https://www.memoriaagent.site/mcp'
+
+== key file missing
+2026-12-23T14:10:18.786273Z  WARN create_acp_agent:setup_agent: config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+2026-12-23T14:10:19.053172Z  WARN config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+2026-12-23T14:10:19.053523Z  WARN config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+2026-12-23T14:10:28.989920Z  WARN config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+2026-12-23T14:10:28.991957Z  WARN config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+2026-12-23T14:10:29.954697Z  WARN toolbox::tools::mcp: MCP server 'memoria' connection failed: Streamable HTTP connection failed for 'memoria' at 'https://www.memoriaagent.site/mcp': Auth required, when send discover request: Auth required: Auth required: authorization required: Bearer
+2026-12-23T14:10:29.954885Z  WARN chisel_mcp::mcp_description_cache: Failed to connect to MCP server 'memoria' for description: Streamable HTTP connection failed for 'memoria' at 'https://www.memoriaagent.site/mcp'
+2026-12-23T14:10:29.972862Z  WARN config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+2026-12-23T14:10:29.981551Z  WARN config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+
+== key file missing
+2026-12-23T14:10:35.187785Z  WARN create_acp_agent:setup_agent: config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+2026-12-23T14:10:35.612485Z  WARN config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+2026-12-23T14:10:35.616284Z  WARN config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+2026-12-23T14:10:45.471293Z  WARN config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+2026-12-23T14:10:45.472203Z  WARN config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+2026-12-23T14:10:46.606021Z  WARN toolbox::tools::mcp: MCP server 'memoria' connection failed: Streamable HTTP connection failed for 'memoria' at 'https://www.memoriaagent.site/mcp': Auth required, when send discover request: Auth required: Auth required: authorization required: Bearer
+2026-12-23T14:10:46.606113Z  WARN chisel_mcp::mcp_description_cache: Failed to connect to MCP server 'memoria' for description: Streamable HTTP connection failed for 'memoria' at 'https://www.memoriaagent.site/mcp'
+2026-12-23T14:10:46.623362Z  WARN config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+2026-12-23T14:10:46.623644Z  WARN config_importers::importers::mcp: [MCP] failed to read file for interpolation <test folder>/none.txt: The system cannot find the file specified. (os error 2)
+
+== www address, key file, real user profile
+2026-12-23T14:08:45.250462Z  INFO toolbox::tools::mcp: MCP server 'memoria' connected successfully
+
+== correct key, file saved with Windows PowerShell -Encoding utf8 (starts with EF BB BF)
+2026-12-23T14:16:39.717125Z  WARN toolbox::tools::mcp: MCP server 'memoria' connection failed: Streamable HTTP connection failed for 'memoria' at 'https://www.memoriaagent.site/mcp': Auth required, when send discover request: Auth required: Auth required: authorization required: Bearer
+
+== inside the signed-in app, one line per window (app log, local time UTC+8)
+2026-12-23 22:24:23.070 [info] MCP server 'memoria' connected successfully
+2026-12-23 22:24:50.298 [info] MCP server 'memoria' connected successfully
+2026-12-23T14:22:52.267868Z  INFO toolbox::tools::mcp: MCP server 'memoria' connected successfully

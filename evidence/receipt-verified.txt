@@ -1,0 +1,8 @@
+$ npx -y memoria-agent receipt verify receipt.json   (receipt.json written by Windsurf on 2026-12-23 at 15:05 UTC, after the hourly batch; checked again outside Windsurf)
+ok    content   sha256 3a36283e48ab4888ad02f352a7fe8aed7eeeba06826c66166aac1897c497fafd, memory mem-77bd0e1f77ff9a82950e303d81d56bbd
+ok    memoria   signed for radzshinwoo/main with public key 53wu7cvVQ9ePMBIMKuZabQfrRkvW7HBt0o8rjnDIV1E
+ok    leaf      leaf 0xf868ad4afda4773080aaf586a45c54468aa89363259b27276161404fccae8c69 (sequence 133)
+ok    proof     leads to root 0x9aacd724281e413f66654184558d7ba63dc14bd8c189000ab26c585c9195454b of batch 10
+ok    chain (Robinhood Chain)  transaction 0xdcf6e5077440642b7cd8c489c5b429170e58c550d404c4d8a44faa8c0ddea607 posted batch 10 with this root to 0x5448de534d32f4db91cbada42b6971290e9298aa
+Every check passed.
+[exit 0]

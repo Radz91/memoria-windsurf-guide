@@ -1,0 +1,13 @@
+Header the Windsurf agent actually sent, seen by a local test server. Dummy keys. Devin Desktop 3.18.2.
+
+address answered with a redirect to another host (what memoriaagent.site does to www.memoriaagent.site):
+127.0.0.1:8811 POST /redir/mcp auth=[Bearer mem_000000000000_dummy_inline]
+localhost:8812 POST /landed/mcp auth=[none] rpc=initialize
+127.0.0.1:8811 POST /redir/mcp auth=[Bearer mem_000000000000_dummy_inline]
+localhost:8812 POST /landed/mcp auth=[none] rpc=notifications/initialized
+
+key file saved as plain text with a line break:
+127.0.0.1:8811 POST /fcrlf/mcp auth=[Bearer mem_000000000000_dummy_from_file]
+
+key file saved as UTF-8 with BOM:
+127.0.0.1:8821 POST /bom/mcp auth=[Bearer ï»¿mem_000000000000_dummy_from_file]

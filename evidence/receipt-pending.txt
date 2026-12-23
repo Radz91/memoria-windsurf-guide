@@ -1,0 +1,5 @@
+$ npx memoria-agent receipt verify receipt.json   (fetched 2026-12-23T14:36:06Z, about one minute after saving)
+ok    content   sha256 3a36283e48ab4888ad02f352a7fe8aed7eeeba06826c66166aac1897c497fafd, memory mem-77bd0e1f77ff9a82950e303d81d56bbd
+ok    memoria   signed for radzshinwoo/main with public key 53wu7cvVQ9ePMBIMKuZabQfrRkvW7HBt0o8rjnDIV1E
+Every check passed. Not checked: the leaf hash, proof and chain (waiting for the hourly batch: fetch the receipt again with get_receipt).
+[exit 0]

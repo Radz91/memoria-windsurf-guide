@@ -1,0 +1,65 @@
+{
+  "type": "memoria-receipt",
+  "receipt_version": 1,
+  "memory_id": "mem-77bd0e1f77ff9a82950e303d81d56bbd",
+  "version": 1,
+  "status": "anchored",
+  "status_detail": "On chain: the batch's Merkle root is posted in the transaction below.",
+  "signed_content": "memoria-memory-v1|{\"account\":\"radzshinwoo\",\"agent_id\":\"main\",\"confidence\":\"medium\",\"created_at\":\"2026-12-23T14:35:10+00:00\",\"id\":\"mem-77bd0e1f77ff9a82950e303d81d56bbd\",\"note\":\"Project Kestrel's preview server runs on port 4173.\",\"project\":\"kestrel\",\"reason\":\"Port 3000 is already used by the docs site.\",\"topic\":\"kestrel/preview-port\",\"updated_at\":null,\"updated_by\":null}",
+  "content_sha256": "3a36283e48ab4888ad02f352a7fe8aed7eeeba06826c66166aac1897c497fafd",
+  "server_signature": {
+    "algorithm": "ed25519",
+    "signed_by": "radzshinwoo/main",
+    "public_key": "53wu7cvVQ9ePMBIMKuZabQfrRkvW7HBt0o8rjnDIV1E",
+    "signature": "ephashvIG2ZOtWUNbMnhPYXeyRkVxjPTL7Jt1DiROwNRHOJ4BJu_mdKU1HT54uZcf8kKd_jHPDcDKJ2jkLuODQ",
+    "signed_at": "2026-12-23T14:35:10+00:00"
+  },
+  "wallet_signature": null,
+  "leaf": {
+    "salt": "0x029ca95b3b9ae11cee4fe74ba158d344d42b79fb4e8b1247c9b296a36b081341",
+    "data": {
+      "v": 1,
+      "seq": 133,
+      "kind": "version",
+      "memory_id": "mem-77bd0e1f77ff9a82950e303d81d56bbd",
+      "version": 1,
+      "at": "2026-12-23T14:35:10+00:00",
+      "content_sha256": "3a36283e48ab4888ad02f352a7fe8aed7eeeba06826c66166aac1897c497fafd",
+      "server_signature": "ephashvig2zotwunbmnhpyxeyrkvxjptl7jt1dirownrhoj4bju_mdku1ht54uzcf8kkd_jhpdcdkj2jkluodq",
+      "wallet_signature": ""
+    },
+    "hash": "0xf868ad4afda4773080aaf586a45c54468aa89363259b27276161404fccae8c69"
+  },
+  "anchor": {
+    "batch": 10,
+    "root": "0x9aacd724281e413f66654184558d7ba63dc14bd8c189000ab26c585c9195454b",
+    "previous_root": "0xa4bec052923b605c27108d9ac7aace69f5d6edeacaa834f47f04ebf71695e66e",
+    "first_seq": 133,
+    "last_seq": 135,
+    "count": 3,
+    "index": 0,
+    "proof": [
+      {
+        "side": "right",
+        "hash": "0xb012f95491d9c23a6adc62d2547714d492b78fb390a0886d4a63596907301476"
+      },
+      {
+        "side": "right",
+        "hash": "0x100c736dcb98ae9733e4762d7a19aeae0f2c619598bd05143515e652285c3f56"
+      }
+    ],
+    "posts": [
+      {
+        "network": "robinhood",
+        "label": "Robinhood Chain",
+        "chain_id": 4663,
+        "contract": "0x5448de534d32f4db91cbada42b6971290e9298aa",
+        "status": "posted",
+        "tx": "0xdcf6e5077440642b7cd8c489c5b429170e58c550d404c4d8a44faa8c0ddea607",
+        "block": 144954477,
+        "explorer": "https://robinhoodchain.blockscout.com/tx/0xdcf6e5077440642b7cd8c489c5b429170e58c550d404c4d8a44faa8c0ddea607"
+      }
+    ]
+  },
+  "how_to_verify": "Keep this receipt. Check it without Memoria with `python receipts.py verify <file>` or `memoria-agent receipt verify <file>`: the content hash, the signatures, the leaf, the Merkle proof and the root on chain."
+}
